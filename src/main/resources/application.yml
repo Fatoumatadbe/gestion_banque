@@ -1,0 +1,4 @@
+            jwt:
+              secret:votre-clé-secréte-key-ici
+              server.port= 8087
+
